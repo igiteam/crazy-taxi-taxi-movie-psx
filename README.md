@@ -9,9 +9,9 @@ A remake of **Taxi** (1998, Luc Besson's film / Gaumont), rebuilt in the **Crazy
 [https://api.github.com/repos/igiteam/crazy-taxi-taxi-movie-psx/git/trees/main?recursive=1](https://api.github.com/repos/igiteam/crazy-taxi-taxi-movie-psx/git/trees/main?recursive=1)
 
 ## Base of the Gameplay
-[![Dreamcast Longplay - Crazy Taxi (OLD)](https://img.youtube.com/vi/qwgdlT9diSo/hqdefault.jpg)](https://ytembed.macosxjs.com/?cXdnZGxUOWRpU28)
+[![Crazy Taxi Dreamcast](https://img.youtube.com/vi/qwgdlT9diSo/hqdefault.jpg)](https://ytembed.macosxjs.com/?cXdnZGxUOWRpU28)
 
-[![Taxi 2: The Game Longplay Gameplay 4K [2001] - [Sega Dreamcast]](https://img.youtube.com/vi/Awe-0Ty76KY/hqdefault.jpg)](https://ytembed.macosxjs.com/?QXdlLTBUeTc2S1k)
+[![Taxi 2 Dreamcast](https://img.youtube.com/vi/Awe-0Ty76KY/hqdefault.jpg)](https://ytembed.macosxjs.com/?QXdlLTBUeTc2S1k)
 
 ## WS11WineCX20.0.4 (MacOSX Big Sur 32bit)
 [WS11WineCX20.0.4.tar.7z](https://github.com/vitor251093/porting-kit-engines/releases/download/wineskin/WS11WineCX20.0.4.tar.7z)
